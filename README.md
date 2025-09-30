@@ -1,5 +1,4 @@
 **Comandos GIt**
-
 *git init*
 Utilizado para iniciar o git em sua pasta.
 
@@ -30,7 +29,6 @@ Esses comandos são utilizados para adicionar o repositorio no github
 *git config --global user.email “meuemail@email.com*
 Utilizado para lançar o repositorio, sempre usar os mesmos dados do github
 
-
 *git clone <URL>*
 Utilizado para baixar um repositorio remoto
 
@@ -46,3 +44,10 @@ utilizados para  ver suas branch ou adicionar
 *git revert <commit>*
 Feito para desfazer antigos comits
 
+**Informaçoes sobre o github importantes**
+Repositorios
+Projetos
+linguagens
+Network
+Aprendizado
+#Para ser adicionado dps(bem resumido meu patrão)
